@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 310" role="img" aria-labelledby="title desc">
+<title id="title">Worst-case backlog from two curve envelopes</title><desc id="desc">The blue arrival curve starts at a burst of three and rises one unit per time. The green service curve starts rising at two time units, then rises twice as fast. Their maximum vertical gap there is five units.</desc>
+<rect width="600" height="310" rx="15" fill="#f5f9fc"/><g font-family="system-ui,sans-serif" fill="#152b3b">
+<path d="M70 30V253H550 M70 208H520 M70 163H520 M70 118H520 M70 73H520" fill="none" stroke="#d2dfe6"/>
+<path d="M70 30V253H550" fill="none" stroke="#294354" stroke-width="2"/>
+<text x="18" y="26" font-size="14">units</text><text x="518" y="280" font-size="14">time</text>
+<text x="57" y="272" font-size="14">0</text><text x="242" y="272" font-size="14">2</text><text x="45" y="146" font-size="14">5</text>
+<path d="M70 253V185.5L520 73" fill="none" stroke="#2452a5" stroke-width="4"/>
+<path d="M70 253H250L520 118" fill="none" stroke="#007965" stroke-width="4"/>
+<path d="M250 140.5V253 M243 143H257 M243 251H257" stroke="#a24510" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="261" y="193" font-size="15" font-weight="600" fill="#93390b">5-unit backlog bound</text>
+<text x="387" y="56" font-size="15" font-weight="600" fill="#2452a5">arrival envelope</text>
+<text x="408" y="223" font-size="15" font-weight="600" fill="#007965">minimum service</text><path d="M450 204L485 141" fill="none" stroke="#007965"/>
+</g></svg>

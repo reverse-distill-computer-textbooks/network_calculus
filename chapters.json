@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Start here",
+    "file": "start.md",
+    "part": "Orientation"
+  },
+  {
+    "title": "1. Traffic envelopes and service guarantees",
+    "file": "chapters/01-traffic-and-service.md",
+    "part": "I · First course"
+  },
+  {
+    "title": "2. From service curves to network reservations",
+    "file": "chapters/02-internet-guarantees.md",
+    "part": "I · First course"
+  },
+  {
+    "title": "3. The algebra of timing bounds",
+    "file": "chapters/03-min-plus-algebra.md",
+    "part": "II · Mathematical tools"
+  },
+  {
+    "title": "4. Operators, feedback, and system equations",
+    "file": "chapters/04-system-operators.md",
+    "part": "II · Mathematical tools"
+  },
+  {
+    "title": "5. Smoothing media without dropping data",
+    "file": "chapters/05-media-smoothing.md",
+    "part": "III · Second course"
+  },
+  {
+    "title": "6. Delay and stability when queues combine flows",
+    "file": "chapters/06-aggregate-fifo.md",
+    "part": "III · Second course"
+  },
+  {
+    "title": "7. Service on short windows and at packet scale",
+    "file": "chapters/07-packet-guarantees.md",
+    "part": "III · Second course"
+  },
+  {
+    "title": "8. Shaping with a moving traffic budget",
+    "file": "chapters/08-varying-shapers.md",
+    "part": "III · Second course"
+  },
+  {
+    "title": "9. Bounding discards in finite systems",
+    "file": "chapters/09-finite-buffers.md",
+    "part": "III · Second course"
+  }
+]
